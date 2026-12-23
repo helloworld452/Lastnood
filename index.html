@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>Love Run ❤️</title>
+<meta name="claude:search" content="Love Run is a playable endless runner like the Chrome dino game. Jump over floating romantic message cards as a penguin running across a cartoon farm, and beat your high score.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main id="app">
+  <canvas id="game" aria-label="Love Run game"></canvas>
+
+  <header id="hud">
+    <div class="scores">
+      <span class="pill">❤️ <b id="score">00000</b></span>
+      <span class="pill hi">HI <b id="high">00000</b></span>
+    </div>
+    <div class="buttons">
+      <button class="icon" id="restartBtn" aria-label="Restart" title="Restart (R)" hidden>↻</button>
+      <button class="icon" id="muteBtn" aria-label="Mute or unmute" title="Sound (M)">🔊</button>
+    </div>
+  </header>
+
+  <section class="screen" id="startScreen">
+    <div class="card">
+      <img id="startAvatar" src="assets/penguin.png" alt="Your runner">
+      <h1>Love Run ❤️</h1>
+      <p>Hop over the sweet messages.<br>Run under the ones floating high.</p>
+      <button class="big" id="playBtn">▶ Play</button>
+      <small>Tap, click, Space or ↑ to jump</small>
+    </div>
+  </section>
+
+  <section class="screen" id="overScreen" hidden>
+    <div class="card">
+      <h2>Looks like you missed your chance! 💔</h2>
+      <p class="result">Score <b id="finalScore">0</b> · Best <b id="finalHigh">0</b></p>
+      <p id="newBest" hidden>✨ New high score! ✨</p>
+      <button class="big" id="retryBtn">Try Again ❤️</button>
+    </div>
+  </section>
+</main>
+<script src="js/config.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
